@@ -1,0 +1,24 @@
+Créditos - eiger_nordwand_swiss_4k_pro
+Relevo: SRTM N46E007 e N46E008 (NASA), via github.com/byrek3d/Alpano2
+Modelagem 3D arquitetônica e vegetação: Blender 4.0.2 (Ponte Coberta Suíça Holzbrücke com treliça Howe, Túnel Alpino integrado à encosta de rocha, Pórtico metálico de largada com semáforo, Chalé de Controle/Cronometragem, Arquibancada alpina de madeira, cercas alpinas, placas de curva e Pinheiros Suíços 3D de 18 camadas)
+Texturas 4K/2K PBR (CC0 Domínio Público — Poly Haven, polyhaven.com):
+  - Asfalto: asphalt_track (4K Diffuse + Normal + ARM)
+  - Grama alpina: leafy_grass (4K Diffuse + Normal + ARM, calibrada em verde esmeralda suíço)
+  - Rochas e paredões dos Alpes Suíços: cliff_side e rock_face_03 (4K Diffuse + Normal + ARM)
+  - Neve alpina e geleiras do Eiger/Mönch/Jungfrau: snow_02 (4K Diffuse + Normal + ARM, blend multi-escala sem repetição)
+  - Brita: gravel_stones (2K Diffuse + Normal + ARM)
+  - Concreto (viadutos e túnel): concrete_floor_worn_001 (2K Diffuse + Normal + ARM)
+  - Madeira dos chalés, arquibancada e ponte coberta suíça: weathered_brown_planks (2K Diffuse + Normal + ARM)
+  - Telhado de ardósia alpina: roof_slates_03 (2K Diffuse + Normal + ARM)
+  - Metal (guard-rails, pórtico e trilhos): metal_plate (2K Diffuse + Normal + ARM)
+  - Casca dos pinheiros suíços: fir_tree_01_bark (Poly Haven, CC0)
+Modelos 3D de vegetação e rochas (CC0 Domínio Público — Poly Haven, polyhaven.com):
+  - Grama 3D: grass_medium_01
+  - Samambaias alpinas 3D: fern_02
+  - Flores alpinas 3D: dandelion_01
+  - Pedras com musgo 3D: rock_moss_set_01
+Árvores originais preservadas:
+  - Árvore 1: "Realistic Tree Model" de aliyeredonarbab, CC BY 4.0
+  - Árvore 2: arvore_realista_corrigida.glb (fornecida pelo autor)
+  - Pinheiros Suíços 3D (pinheiro_suico_alpino): modelados em Blender 4.0.2 + casca Poly Haven CC0
+Traçado e Marcos: Eiger Nordwand Short Track (~2.449 m, 11 curvas, sentido horário, Ponte Coberta Suíça, Túnel na encosta, Complexo de Largada e Vila/Trem preservados)
