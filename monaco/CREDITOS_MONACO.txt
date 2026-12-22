@@ -1,0 +1,12 @@
+Créditos — Circuit de Monaco (monaco_f1_4k_pro)
+Traçado oficial GPS: Open-source F1 Circuits GeoJSON (github.com/bacinger/f1-circuits, mc-1929.geojson — 3.337 m, 19 curvas)
+Edifícios, píeres e Piscina Olímpica: OpenStreetMap / Geofabrik Monaco (© OpenStreetMap contributors, ODbL — 1.078 prédios reais, 35 píeres do Port Hercule, Stade Nautique Rainier III)
+Imagem de Satélite 4K: Esri World Imagery (Zoom 17 local ±950m e Zoom 14 macro ±3.8km Riviera)
+Relevo 3D (DEM): AWS Open Data Terrain Tiles (Terrarium DEM Zoom 13/14) + Open-Meteo Elevation API
+Modelagem 3D arquitetônica e circuito: Blender 4.0.2 (monaco_f1_blender.blend — Circuito F1 com grid/zebras/Armco/redes FIA/pórtico, Túnel Louis II com galeria marítima, Cassino de Monte-Carlo com cúpulas de cobre verde e fonte espelhada, 38 superiates de luxo, boxes F1, 6 arquibancadas, 1.078 prédios com telhados 3D, palmeiras mediterrâneas e pinheiros)
+Texturas 4K/2K PBR e Modelos 3D (CC0 Domínio Público — Poly Haven, polyhaven.com):
+  - Asfalto F1: asphalt_pit_lane (4K Diffuse + Normal + ARM)
+  - Telhados terracota: clay_roof_tiles_02 (2K Diffuse + Normal + ARM)
+  - Fachadas e pedra: painted_plaster_wall, sandstone_blocks_05, precast_stone_paving, brushed_concrete, cliff_side (2K/4K PBR)
+  - Deck de teca dos superiates: oak_wood_planks (2K PBR)
+  - Postes de rua Monte-Carlo 3D: street_lamp_01 (Poly Haven CC0)
